@@ -1,0 +1,16 @@
+@font-face{font-family:Text;src:url(BricolageGrotesque-Regular.ttf)}
+@font-face{font-family:Large;src:url(BricolageGrotesque48pt-Light.ttf)}
+:root{--paper:#f3f5fb;--panel:#e3e8f4;--ink:#0b1328;--soft:#4c5877;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--paper:#04070f;--panel:#101831;--ink:#f3f6fd;--soft:#a3afd0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Text,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:40px 20px 72px}
+nav{display:flex;align-items:center;gap:20px;margin-bottom:44px;color:var(--soft)}
+nav img{width:44px;height:44px;border-radius:10px;display:block}
+nav a{padding:10px 0}
+h1{font:400 44px/1.1 Large,system-ui,sans-serif;margin:0 0 10px;text-wrap:balance}
+h2{font:400 24px/1.25 Large,system-ui,sans-serif;margin:40px 0 8px}
+p,ul{margin:0 0 14px}ul{padding-left:20px}li{margin-bottom:6px}
+.soft{color:var(--soft)}
+.panel{background:var(--panel);border-radius:10px;padding:18px 20px;margin-top:28px}.panel p{margin:0}
+a{color:inherit;text-underline-offset:3px}

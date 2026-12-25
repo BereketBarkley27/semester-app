@@ -1,0 +1,168 @@
+{
+ "trips": {
+  "edition": 1,
+  "bytes": 711628,
+  "sha256": "116508ae1caf0733ace47743d2d54675ab3809e520ae6ec8cda36c04bc7353a8"
+ },
+ "notes": [
+  {
+   "id": "esn-ryanair",
+   "kind": "deal",
+   "title": "15% off Ryanair",
+   "says": "Up to 4 one-way flights with an ESNcard, the exchange students' card.",
+   "who": "Students on an exchange or a full degree abroad who hold an ESNcard. If your program is run by a US college, ask the local ESN group first.",
+   "bring": "An active ESNcard, added to your ESNcard.org profile and your myRyanair account before you book.",
+   "catches": "Book at least 28 days ahead, on a computer and not in the app. No free checked bag and no refunds. For flights until June 12, 2027.",
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "HR",
+    "CY",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "DE",
+    "GR",
+    "HU",
+    "IS",
+    "IE",
+    "IT",
+    "LV",
+    "LT",
+    "LU",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SK",
+    "SI",
+    "ES",
+    "SE",
+    "CH",
+    "GB"
+   ],
+   "link": "https://www.esncard.org/page/terms-conditions-ryanair",
+   "first": "2026-12-25",
+   "last": "2027-05-15",
+   "ends": true,
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "uk-railcard",
+   "kind": "deal",
+   "title": "A third off trains in Britain",
+   "says": "The 16 to 25 Railcard is £35 for a year.",
+   "who": "Anyone from 16 to 25. The page has no rule about nationality.",
+   "bring": "Your passport and a photo to buy it, and the Railcard on every trip.",
+   "catches": "Tickets have a £12 minimum from 4:30 to 10 AM on weekdays, with a few exceptions. It doesn't work on the Eurostar.",
+   "countries": [
+    "GB"
+   ],
+   "link": "https://www.railcard.co.uk/16-25-railcard/",
+   "first": "2026-12-25",
+   "last": "2027-03-08",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "frecciayoung",
+   "kind": "deal",
+   "title": "Fast trains in Italy from €19",
+   "says": "FrecciaYOUNG tickets are €19, €29 or €39, by route.",
+   "who": "Anyone under 30 who has joined CartaFreccia, Trenitalia's members' club.",
+   "bring": "Your CartaFreccia number when you book. Carry ID too, because the page doesn't say if they check your age.",
+   "catches": "Buy it at least 11 days ahead. No changes and no refunds.",
+   "countries": [
+    "IT"
+   ],
+   "link": "https://www.trenitalia.com/en/offers/frecciayoung.html",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "italo-young",
+   "kind": "deal",
+   "title": "40% to 70% off Italo trains",
+   "says": "Italo Young takes that off the Flex fare, while seats last.",
+   "who": "Anyone from 14 to 29.",
+   "bring": "ID on the train, because staff can ask for it.",
+   "catches": "Buy it at least 11 days ahead. Smart class only, and no refunds.",
+   "countries": [
+    "IT"
+   ],
+   "link": "https://www.italotreno.com/en/train-offers/italo-young",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "renfe-joven",
+   "kind": "deal",
+   "title": "30% off fast trains in Spain",
+   "says": "The Más Renfe Joven card is €50 for a year. It's 25% off regional trains.",
+   "who": "Anyone from 14 to 25 on the day they buy it.",
+   "bring": "The card on your phone, and your passport. The page doesn't say which ID it takes.",
+   "catches": "It doesn't work on AVLO, the cheap fast trains, so compare those first.",
+   "countries": [
+    "ES"
+   ],
+   "link": "https://www.renfe.com/es/en/ayuda/informacion-legal-viajeros/billetes-abonos/condiciones-tarjeta-mas-renfe-joven/descripcion-adquisicion",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "bahncard",
+   "kind": "deal",
+   "title": "25% off trains in Germany",
+   "says": "My BahnCard 25 is €39.90 for a year.",
+   "who": "Anyone under 27.",
+   "bring": "The card in the DB app, and your passport on the train.",
+   "catches": "It renews itself for another year. Cancel in writing at least 4 weeks before it ends.",
+   "countries": [
+    "DE"
+   ],
+   "link": "https://int.bahn.de/en/offers/bahncard/bahncard25/mybahncard-25",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "vorteilscard",
+   "kind": "deal",
+   "title": "Half off trains in Austria",
+   "says": "The Vorteilscard Jugend is €21.70 for a year.",
+   "who": "Anyone under 26.",
+   "bring": "The card, and a photo ID that shows your age.",
+   "catches": "It can renew itself if you pay by direct debit. Saving a seat still costs extra.",
+   "countries": [
+    "AT"
+   ],
+   "link": "https://www.oebb.at/en/tickets-kundenkarten/kundenkarten/vorteilscard",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "cp-youth",
+   "kind": "deal",
+   "title": "Up to 25% off trains in Portugal",
+   "says": "CP's youth discount needs no card.",
+   "who": "Anyone 25 or younger.",
+   "bring": "Something that shows your age, like your passport.",
+   "catches": "The city trains around Lisbon and Porto aren't on its list.",
+   "countries": [
+    "PT"
+   ],
+   "link": "https://www.cp.pt/info/en/w/youth",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  }
+ ]
+}

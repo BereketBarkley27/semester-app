@@ -1,8 +1,8 @@
 {
  "trips": {
-  "edition": 1,
-  "bytes": 711628,
-  "sha256": "116508ae1caf0733ace47743d2d54675ab3809e520ae6ec8cda36c04bc7353a8"
+  "edition": 9,
+  "bytes": 1468933,
+  "sha256": "c984610fb87d1bdd1ed85b6ae46d01a463f63a497943ffece3ddad83c9cc5666"
  },
  "notes": [
   {
@@ -162,6 +162,439 @@
    "link": "https://www.cp.pt/info/en/w/youth",
    "first": "2026-12-25",
    "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "sncf-jeune",
+   "kind": "deal",
+   "title": "30% off trains in France",
+   "says": "The Carte Avantage Jeune is €49 for a year.",
+   "who": "Anyone from 12 to 27. The page has no rule about nationality.",
+   "bring": "The card on your phone, and an official ID, because staff can ask for it.",
+   "catches": "It covers TGV INOUI and Intercités. Regional TER trains are 25% to 50% off, and only in some regions.",
+   "countries": [
+    "FR"
+   ],
+   "link": "https://www.sncf-voyageurs.com/en/travel-with-us/in-france/mainline-cards-and-fares/avantage-card/avantage-jeune/",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "eurostar-youth",
+   "kind": "deal",
+   "title": "Up to 20% off Eurostar",
+   "says": "The youth fare is up to 20% off Standard, and up to 15% off the classes above.",
+   "who": "Anyone from 12 to 25 on the day of travel. The page has no rule about nationality.",
+   "bring": "Your passport. The page doesn't say which proof of age it takes.",
+   "catches": "Only between France, Belgium, the Netherlands and Germany, so not to London. Some trains only, while seats last.",
+   "countries": [
+    "FR",
+    "BE",
+    "NL",
+    "DE"
+   ],
+   "link": "https://www.eurostar.com/rw-en/deals/youth-fare",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "interrail-youth",
+   "kind": "deal",
+   "title": "Trains across Europe from €212",
+   "says": "The Interrail youth pass covers 4 travel days in a month for €212, or 7 for €286.",
+   "who": "Anyone from 12 to 27 on the day the trip starts. The site first asks which country you live in, and shows the passes for it.",
+   "bring": "The pass, and your passport. The page doesn't say which ID is checked.",
+   "catches": "Most fast and night trains need a paid seat too. In the country you live in, it covers one trip out and one back.",
+   "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "HR",
+    "CZ",
+    "DK",
+    "EE",
+    "FI",
+    "FR",
+    "DE",
+    "GR",
+    "HU",
+    "IE",
+    "IT",
+    "LV",
+    "LT",
+    "LU",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SK",
+    "SI",
+    "ES",
+    "SE",
+    "CH",
+    "GB"
+   ],
+   "link": "https://www.interrail.com/en/interrail-passes/global-pass",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "ireland-young-adult",
+   "kind": "deal",
+   "title": "Half off buses and trains in Ireland",
+   "says": "The TFI Young Adult Leap Card takes 50% off public transport fares.",
+   "who": "Anyone from 19 to 25, student or not. The page has no rule about nationality.",
+   "bring": "The card on every trip. It's ordered online and has your name and photo on it.",
+   "catches": "A €5 deposit and at least €5 of credit to start. Some bus companies only give it online or in the TFI Go app.",
+   "countries": [
+    "IE"
+   ],
+   "link": "https://www.transportforireland.ie/fares/50-discount-for-young-adult-and-student-leap-card-holders-on-commercial-bus-operators/",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "sj-norway-student",
+   "kind": "deal",
+   "title": "Half off SJ trains in Norway",
+   "says": "Students get 50% off a Standard Flexible ticket.",
+   "who": "Full-time students under 30. The page has no rule about nationality.",
+   "bring": "An ISIC card, on your phone or in plastic, or a Norwegian student ID.",
+   "catches": "It's half of the flexible price, so check first if a normal ticket is cheaper. Other train companies aren't on this page.",
+   "countries": [
+    "NO"
+   ],
+   "link": "https://www.sj.no/en/discounts/",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "sj-sweden-youth",
+   "kind": "deal",
+   "title": "15% off SJ trains in Sweden",
+   "says": "SJ always takes 15% off second class for young people and students.",
+   "who": "Anyone from 16 to 25, and students. The page has no rule about nationality.",
+   "bring": "Your passport on the train. If you buy it as a student, an ISIC card too.",
+   "catches": "Second class only. Last minute tickets for 25 and under come out 24 hours before the train leaves.",
+   "countries": [
+    "SE"
+   ],
+   "link": "https://www.sj.se/en/tickets-and-discounts/student-and-youth",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "czech-student-half",
+   "kind": "deal",
+   "title": "Half off Czech trains and buses",
+   "says": "Students get 50% off the full fare, all year, with every train company.",
+   "who": "Full-time students from 18 to 25. Studying at a similar level abroad counts too.",
+   "bring": "An ISIC card, on your phone or in plastic.",
+   "catches": "Second class, and only inside the country. It's half of the full base fare, so compare the special offers.",
+   "countries": [
+    "CZ"
+   ],
+   "link": "https://www.isic.cz/en/discounts-in-transportation",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "prague-student-pass",
+   "kind": "deal",
+   "title": "A month of Prague transit for 130 Kč",
+   "says": "Students pay 130 Kč a month instead of 550, or 360 Kč for 3 months.",
+   "who": "Full-time students from 18 to 25. If you study abroad, a valid ISIC card is all the proof they ask for.",
+   "bring": "An ISIC card, plus a passport and a photo if you want the paper pass.",
+   "catches": "No student price on single tickets. These are the 2026 prices, so check them again in January.",
+   "countries": [
+    "CZ"
+   ],
+   "link": "https://pid.cz/en/new-pid-tariff-from-1-january-2026-dont-pay-more-than-you-have-to/",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "national-express-young",
+   "kind": "deal",
+   "title": "A third off coaches in Britain",
+   "says": "National Express's Young Persons Coachcard is £30 for a year.",
+   "who": "Anyone from 16 to 26, and full-time students of any age. The page has no rule about nationality.",
+   "bring": "The email that confirms your Coachcard, your ticket, and proof of your age or that you're a student.",
+   "catches": "Only off Standard and Fully Flexible fares, so compare the cheapest ticket first.",
+   "countries": [
+    "GB"
+   ],
+   "link": "https://www.nationalexpress.com/en/offers/coachcards/young-person",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "sas-young",
+   "kind": "deal",
+   "title": "Up to 70% off SAS flights",
+   "says": "SAS Young fares are up to 70% off, and changing the date has no fee.",
+   "who": "Anyone from 12 to 25. The page has no rule about nationality or being a student.",
+   "bring": "Your passport. The page doesn't say how they check your age.",
+   "catches": "Up to 70% is the most, not the usual, so compare. If you change, you pay the difference in fare.",
+   "countries": [
+    "DK",
+    "NO",
+    "SE"
+   ],
+   "link": "https://www.flysas.com/en/sas-young",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "vienna-youth-pass",
+   "kind": "deal",
+   "title": "A year of Vienna transit for €310.40",
+   "says": "The youth pass is €310.40 from January 1, instead of €483.10.",
+   "who": "Anyone under 26, student or not. The page has no rule about nationality.",
+   "bring": "A photo ID and a passport photo for the card, or an account in the WienMobil shop for the digital one.",
+   "catches": "It's a whole year, so compare monthly passes for a short stay. It doesn't cover the airport.",
+   "countries": [
+    "AT"
+   ],
+   "link": "https://www.wienerlinien.at/en/web/wl-en/new-fares-from-1-january-2027",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "vienna-opera-under-27",
+   "kind": "deal",
+   "title": "€25 seats at the Vienna State Opera",
+   "says": "Any seats left half an hour before the show are €25.",
+   "who": "Anyone under 27. You don't have to be a U27 member for these.",
+   "bring": "Your passport, to show your age at the box office in the foyer.",
+   "catches": "Only if seats are left. The U27 membership itself is only for EU citizens and permanent residents.",
+   "countries": [
+    "AT"
+   ],
+   "link": "https://www.wiener-staatsoper.at/en/u27/",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "berlin-classiccard",
+   "kind": "deal",
+   "title": "Opera in Berlin for €18",
+   "says": "With the ClassicCard, opera and ballet are €18 and concerts €16, at 11 places in Berlin.",
+   "who": "Anyone from 14 to 29. The page has no rule about where you live.",
+   "bring": "A photo of your ID to sign up in the app, and the ID itself at the door.",
+   "catches": "The card is €28 for a year. Last minute seats are €13 and €11, from 2 hours before.",
+   "countries": [
+    "DE"
+   ],
+   "link": "https://www.classiccard.de/en/faq",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "young-rbo",
+   "kind": "deal",
+   "title": "£30 seats at the Royal Opera House",
+   "says": "Young RBO is free to join and has £30 tickets for ballet and opera on the Main Stage.",
+   "who": "Anyone from 16 to 25. The page has no rule about nationality or where you live.",
+   "bring": "An account on its site with your date of birth. Take your passport, because the page doesn't say what's checked.",
+   "catches": "Not every show is in it. Sign in to see which dates have £30 seats.",
+   "countries": [
+    "GB"
+   ],
+   "link": "https://www.rbo.org.uk/ticket-deals/young-rbo",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "young-barbican",
+   "kind": "deal",
+   "title": "Movies and shows in London from £6",
+   "says": "Young Barbican is free to join, with movie tickets at £6 and money off art, music and theater.",
+   "who": "Anyone from 16 to 29, and you can bring a friend that age. The page has no rule about where you live.",
+   "bring": "A free Young Barbican account. Take ID too, because the page doesn't say if they check your age.",
+   "catches": "£6 is the lowest price, and it changes by event.",
+   "countries": [
+    "GB"
+   ],
+   "link": "https://www.barbican.org.uk/join-support/young-barbican",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "scala-under-35",
+   "kind": "deal",
+   "title": "35% off seats at La Scala in Milan",
+   "says": "The Under30/35 Pass is €10 and opens 35% off chosen shows, and 40% on some Thursdays.",
+   "who": "Anyone born in 1991 or later. The page has no rule about nationality.",
+   "bring": "The pass, which is sold only online and comes as a PDF. Take your passport for your age.",
+   "catches": "Only stalls and boxes, on dates marked U35, and those can still cost a lot. It's good until November 30, 2027.",
+   "countries": [
+    "IT"
+   ],
+   "link": "https://www.teatroallascala.org/en/season/box-office/young-people-and-promotions/la-scala-under30-35/pass-under-30-35.html",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "concertgebouw-sprint",
+   "kind": "deal",
+   "title": "€18 concerts at the Concertgebouw",
+   "says": "Sprint tickets are €18 in the Main Hall and €11 in the Recital Hall, in Amsterdam.",
+   "who": "Anyone under 30. The page has no rule about nationality or where you live.",
+   "bring": "Your passport. The page doesn't say how they check your age.",
+   "catches": "They open 4 hours before the concert, and only if it isn't sold out. Pick the price called Online Sprint under 30.",
+   "countries": [
+    "NL"
+   ],
+   "link": "https://www.concertgebouw.nl/en/tickets/discounts",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "vatican-student",
+   "kind": "deal",
+   "title": "Vatican Museums for €10",
+   "says": "Students pay €10. The full price goes up to €22 on January 1.",
+   "who": "Students up to and including 25. The page has no rule about nationality.",
+   "bring": "A paper or card from your college that says you're enrolled this year.",
+   "catches": "Booking online to skip the line is €5 more. Without the proof you have to buy a full ticket.",
+   "countries": [
+    "IT"
+   ],
+   "link": "https://www.museivaticani.va/content/museivaticani/en/organizza-visita/tariffe-e-biglietti/biglietto-ridotto-studenti.html",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "barcelona-t-jove",
+   "kind": "deal",
+   "title": "90 days of Barcelona transit for €47.35",
+   "says": "The T-jove covers every zone for 90 days in a row, €47.35 from January 1.",
+   "who": "Anyone under 30. The page has no rule about nationality.",
+   "bring": "A T-mobilitat account and its card with your name, or your phone. Carry ID, because staff can ask.",
+   "catches": "The page may still show 2026's €45.50. The 90 days start the first time you use it. It covers the metro to the airport.",
+   "countries": [
+    "ES"
+   ],
+   "link": "https://www.tmb.cat/en/barcelona-fares-metro-bus/t-jove",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "madrid-abono-joven",
+   "kind": "deal",
+   "title": "A month of Madrid transit for €10",
+   "says": "The Abono Joven is €10 for 30 days, in every zone.",
+   "who": "Anyone from 15 to 25 who lives in the Madrid region or a few towns near it.",
+   "bring": "Your passport, a photo, and a padrón certificate from the last 3 months. That's the town hall's proof of address.",
+   "catches": "The card is €4 the first time, and you need an appointment to get it at an office. Check the 2027 price in January.",
+   "countries": [
+    "ES"
+   ],
+   "link": "https://www.crtm.es/billetes-y-tarifas/buscador/abono-joven/",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "belgium-under-26",
+   "kind": "deal",
+   "title": "40% off trains in Belgium",
+   "says": "Under 26, every ticket is 40% off. With Train+ at €4 a month, no trip is over €5.50.",
+   "who": "Anyone under 26. The page has no rule about nationality.",
+   "bring": "Your passport. The page doesn't say which proof of age it takes.",
+   "catches": "The cheapest a ticket gets is about €2.60. The €5.50 limit is for second class.",
+   "countries": [
+    "BE"
+   ],
+   "link": "https://www.belgiantrain.be/en/products/youth",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "swiss-half-fare-youth",
+   "kind": "deal",
+   "title": "Half off trains in Switzerland",
+   "says": "The youth Half Fare Travelcard is CHF 120 for a year. It covers most trains, boats and buses.",
+   "who": "Anyone from 16 to 24. The page doesn't say if you have to live there.",
+   "bring": "Your SwissPass, which holds the card.",
+   "catches": "It renews itself every year until you cancel. Short trips can be less than half off.",
+   "countries": [
+    "CH"
+   ],
+   "link": "https://www.sbb.ch/en/offers/half-fare-travelcard",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "malba-wednesday",
+   "kind": "deal",
+   "title": "Free Wednesdays at MALBA",
+   "says": "Students get into the Buenos Aires museum free on Wednesdays, and for 7,000 pesos on other days.",
+   "who": "Students with a valid ID. The page doesn't say if a foreign student ID counts.",
+   "bring": "Your student ID, on your phone or in plastic.",
+   "catches": "Closed on Tuesdays. Prices in Argentina change often, so look again before you go.",
+   "countries": [
+    "AR"
+   ],
+   "link": "https://malba.org.ar/en/visitar/",
+   "first": "2026-12-25",
+   "last": "2027-03-31",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "table-mountain-student",
+   "kind": "deal",
+   "title": "Table Mountain cable car for R320",
+   "says": "Students pay R320 there and back, instead of R530 at the ticket office.",
+   "who": "Students 18 or older, from South Africa or abroad.",
+   "bring": "A valid student card, local or international.",
+   "catches": "Until June 30, 2027. Sold only at the ticket office at the bottom, not online. It closes in bad weather, so check that morning.",
+   "countries": [
+    "ZA"
+   ],
+   "link": "https://www.tablemountain.net/plan-your-visit/student-special",
+   "first": "2026-12-25",
+   "last": "2027-06-15",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "kyoto-museum-student",
+   "kind": "deal",
+   "title": "Kyoto National Museum for ¥350",
+   "says": "University students pay ¥350 instead of ¥700 for the museum's own collection.",
+   "who": "University students. The page has no rule about nationality or which country you study in.",
+   "bring": "Your student ID.",
+   "catches": "Closed on most Mondays, and December 28 to January 1. After March 22 only the gardens are open, until a show starts on April 20.",
+   "countries": [
+    "JP"
+   ],
+   "link": "https://www.kyohaku.go.jp/eng/visit/info/",
+   "first": "2026-12-25",
+   "last": "2027-03-22",
+   "ends": true,
    "checked": "2026-12-25"
   }
  ]
